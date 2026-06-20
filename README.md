@@ -1,4 +1,4 @@
-# OMP — Multi-Index Delta Breakout Engine
+# Dhan Delta Breakout Engine
 
 Automated options trading engine for Indian indices (BANKNIFTY, NIFTY, FINNIFTY, SENSEX, BANKEX) using delta-based strike selection and opening-range breakout strategy via [Dhan](https://dhan.co) broker API.
 
@@ -14,8 +14,8 @@ Automated options trading engine for Indian indices (BANKNIFTY, NIFTY, FINNIFTY,
 
 ```bash
 # Clone
-git clone https://github.com/vkchauhan2020/OMP.git
-cd OMP
+git clone https://github.com/vkchauhan2020/dhan-delta-breakout-engine.git
+cd dhan-delta-breakout-engine
 
 # Install dependencies
 pip install -r requirements.txt
